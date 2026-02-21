@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Today's Casualties — Tech Obituary",
+  title: "Bittim, gözün aydın...",
   description:
     "A real-time graveyard for dying and dead technologies. Press F to pay respects.",
 };
