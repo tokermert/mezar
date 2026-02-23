@@ -135,8 +135,8 @@
   left: 50%;
   transform: translateX(-50%);
   z-index: 9999;
-  pointer-events: none;
-  /* Alt katmandaki butonlara tıklamayı engellemez */
+  pointer-events: auto;
+  /* Allow clicking the link */
   display: flex;
   align-items: center;
   justify-content: center;

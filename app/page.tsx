@@ -70,7 +70,17 @@ export default async function Home() {
       {/* Watermark */}
       <div className="site-watermark">
         <span className="rip-icon">🪦</span>
-        <span className="watermark-text">COOKED BY @MERTOKER</span>
+        <span className="watermark-text">
+          BUILD BY{" "}
+          <a
+            href="https://merttoker.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-red-400 transition-colors"
+          >
+            @MERTOKER
+          </a>
+        </span>
       </div>
     </div>
   );
