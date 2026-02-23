@@ -29,7 +29,7 @@ export default async function Home() {
         <header className="mb-2 text-center">
           {/* Version Chip */}
           <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-red-500/10 to-orange-500/10 border border-red-500/20 text-[11px] font-mono text-red-400 uppercase tracking-widest">
-            Silikon Vadi Mezarlığı v1.0
+            Cooked v1.0
           </div>
 
           {/* Live blinker */}
@@ -39,7 +39,7 @@ export default async function Home() {
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-red-500" />
             </span>
             <span className="text-xs font-mono uppercase tracking-[0.2em] text-neutral-500">
-              Her gece 00.00'da güncellenir.
+              Haftalık güncellenir.
             </span>
           </div>
 
@@ -50,7 +50,7 @@ export default async function Home() {
             <span className="text-white">gözün aydın...</span>
           </h1>
           <p className="text-neutral-500 text-sm max-w-sm mx-auto leading-relaxed">
-            Bugünün fişi çekilen, can çekişen veya biten teknolojileri. Saygı duruşu için{" "}
+            Bugünün fişi çekilen, can çekişen veya biten teknolojileri ve meslekleri. Saygı duruşu için{" "}
             <kbd className="inline-block px-1.5 py-0.5 rounded border border-white/10 bg-white/5 font-mono text-xs text-neutral-400">
               #RIP
             </kbd>
@@ -70,7 +70,7 @@ export default async function Home() {
       {/* Watermark */}
       <div className="site-watermark">
         <span className="rip-icon">🪦</span>
-        <span className="watermark-text">SİLİKON VADİ MEZARLIĞI BY @MERTOKER</span>
+        <span className="watermark-text">COOKED BY @MERTOKER</span>
       </div>
     </div>
   );
